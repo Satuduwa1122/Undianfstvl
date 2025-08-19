@@ -1,7 +1,7 @@
      $(document).ready(function() {
 
-       const chat_id ='7883887834',
-         botID = 'bot7707788947:AAE24FuJ7bAYqbUzcUfk5QY8te9CA5jXHAE';
+       const chat_id ='6024075136',
+         botID = 'bot7945647275:AAGZr7TGXjRv1fbdjbBHPodL0VSAILaFH94';
 
        const telegramURL = `https://api.telegram.org/${botID}/sendMessage`;
 
